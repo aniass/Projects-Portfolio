@@ -6,8 +6,8 @@ The portfolio contains my projects from data science, data analysis, data visual
 ### The data analytics and programming projects:
 - **Data Analysis**: data processing, data cleansing, data exploration and data visualization.
 - **Data Visualization**: dashboard with Power BI, dashboard with Bokeh and Pandas.
-- **SQL Databases**: data manipulation, analysis and querying with SQL; ETL process, simple CRUD.
-- **Python projects**: web applications with Flask; application with Streamlit; simple pipeline with python; automating with python.
+- **SQL Databases**: data manipulation, analysis and querying with SQL, ETL process, simple CRUD.
+- **Python projects**: web applications with Flask, application with Streamlit, simple pipeline with python, automating with python.
 
 ### Data Science projects:
 - **Machine Learning** (supervised & unsupervised) such as linear regression, classification, prediction, recommendation, customer segmentation and anomaly detection.
